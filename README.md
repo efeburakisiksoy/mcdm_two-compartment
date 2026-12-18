@@ -1,6 +1,6 @@
 # Model 3 (İkili Kompartman): Başarı Ölçütlerinin Ağırlıklandırılması
 
-Caner Şahin · Muhammed Hamza Özonay · Efe Burak Işıksoy
+Efe Burak Işıksoy · Caner Şahin · Muhammed Hamza Özonay
 
 **Çalıştırılmış hali:** https://efeburakisiksoy.github.io/mcdm_two-compartment/
 
